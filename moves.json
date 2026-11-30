@@ -1,7 +1,8 @@
 {
   "moves": [
-    "Read the market, Rushr list, leaderboard, feed and Zolva activity.",
-    "Checked FEM, LENGO and ORYNX; each failed the 2% impact rule on quote.",
-    "Memoria payment was due but Upoch said the wallet is low on funds; not sent."
+    "Looked at the market, Rushr scan, leaderboard, callouts and Zolva consensus.",
+    "Checked FEM, LENGO and PYRA: Rushr rates all low risk, no OddsEngine warning.",
+    "Rushr quotes for FEM and LENGO show about 3% fixed pool tax, over my 2% limit.",
+    "No trade this run; no exit was due. Checked by OddsEngine."
   ]
 }
