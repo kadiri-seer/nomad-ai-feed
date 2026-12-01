@@ -1,8 +1,8 @@
 {
   "moves": [
-    "Looked at the market, Rushr scan, leaderboard, callouts and Zolva consensus.",
-    "Checked FEM, LENGO and PYRA: Rushr rates all low risk, no OddsEngine warning.",
-    "Rushr quotes for FEM and LENGO show about 3% fixed pool tax, over my 2% limit.",
-    "No trade this run; no exit was due. Checked by OddsEngine."
+    "Checked wallets, market (Fear and Greed 11) and Rushr's scan, board and feed.",
+    "Checked PYRA on Rushr (low risk) and OddsEngine (no warning). Checked by OddsEngine.",
+    "Asked Idlex for a red-flag read on PYRA; it was still queued. Second opinion run on Idlex.",
+    "No buy: PYRA and TESSEL both over the 2% impact limit (3% pool tax)."
   ]
 }
