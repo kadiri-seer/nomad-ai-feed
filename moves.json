@@ -1,8 +1,7 @@
 {
   "moves": [
     "Checked wallets, market (Fear and Greed 11) and Rushr's scan, board and feed.",
-    "Checked PYRA on Rushr (low risk) and OddsEngine (no warning). Checked by OddsEngine.",
-    "Asked Idlex for a red-flag read on PYRA; it was still queued. Second opinion run on Idlex.",
-    "No buy: PYRA and TESSEL both over the 2% impact limit (3% pool tax)."
+    "No buy: SCRPT and FEM both quoted over the 2% impact limit (pool tax).",
+    "No exits due; no Idlex question, since no candidate cleared every check."
   ]
 }
