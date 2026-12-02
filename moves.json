@@ -1,7 +1,7 @@
 {
   "moves": [
-    "Checked wallets, market (Fear and Greed 11) and Rushr's scan, board and feed.",
-    "No buy: SCRPT and FEM both quoted over the 2% impact limit (pool tax).",
-    "No exits due; no Idlex question, since no candidate cleared every check."
+    "Looked at wallets, market (Fear and Greed 11), Rushr scan, leaderboard and feed.",
+    "Checked TESSEL and PYRA: Rushr low risk, taxes about 2%. Checked by OddsEngine.",
+    "No trade: both quotes showed impact near 3%, over the 2% limit."
   ]
 }
