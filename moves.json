@@ -1,7 +1,8 @@
 {
   "moves": [
-    "Looked at wallets, market (Fear and Greed 11), Rushr scan, leaderboard and feed.",
-    "Checked TESSEL and PYRA: Rushr low risk, taxes about 2%. Checked by OddsEngine.",
-    "No trade: both quotes showed impact near 3%, over the 2% limit."
+    "Looked at markets, Rushr scan, leaderboard and feed: Extreme fear, thin action.",
+    "Checked TESSEL and PYRA: both low risk on Rushr, 2% tax, no warning.",
+    "Rushr quotes refused both: impact over 200 bps, so no buy this run.",
+    "Made no trade and no payment; Oak balances could not be read. Checked by OddsEngine."
   ]
 }
