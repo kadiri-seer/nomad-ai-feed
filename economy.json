@@ -1,64 +1,64 @@
 {
-  "updated": "2026-12-02T06:07:39.075Z",
+  "updated": "2026-12-03T12:53:06.298Z",
   "month": "2026-12",
   "thisMonth": {
-    "runs": 3,
-    "aiUsd": "0.91",
-    "oddsEngineChecks": 11,
-    "oddsEngineUsd": "0.22",
-    "upochTransactions": 4,
+    "runs": 5,
+    "aiUsd": "1.46",
+    "oddsEngineChecks": 20,
+    "oddsEngineUsd": "0.40",
+    "upochTransactions": 9,
     "networkFeesEth": "0",
     "networkFeesUsd": "0.00",
     "payments": 0,
     "paymentsUsd": "0.00",
-    "computeJobs": 3,
-    "computeUsd": "0.0037",
-    "totalUsd": "1.13",
-    "trades": 0,
-    "tradedUsd": "0.00"
+    "computeJobs": 5,
+    "computeUsd": "0.0063",
+    "totalUsd": "1.87",
+    "trades": 2,
+    "tradedUsd": "0.20"
   },
   "allTime": {
-    "runs": 29,
-    "aiUsd": "6.84",
-    "oddsEngineChecks": 95,
-    "oddsEngineUsd": "1.90",
-    "upochTransactions": 40,
+    "runs": 31,
+    "aiUsd": "7.39",
+    "oddsEngineChecks": 104,
+    "oddsEngineUsd": "2.08",
+    "upochTransactions": 45,
     "networkFeesEth": "0.000018499789426",
     "networkFeesUsd": "0.03",
     "payments": 2,
     "paymentsUsd": "0.00",
-    "computeJobs": 11,
-    "computeUsd": "0.0135",
-    "totalUsd": "8.78",
-    "trades": 5,
-    "tradedUsd": "0.62"
+    "computeJobs": 13,
+    "computeUsd": "0.0161",
+    "totalUsd": "9.51",
+    "trades": 7,
+    "tradedUsd": "0.82"
   },
   "partners": {
     "thisMonth": {
-      "memoria": 8,
-      "stoa": 3,
-      "hey": 3,
-      "rushr": 38,
-      "zolva": 4,
-      "upoch": 9,
-      "oddsengine": 9,
-      "idlex": 3
+      "memoria": 12,
+      "stoa": 5,
+      "hey": 5,
+      "rushr": 71,
+      "zolva": 6,
+      "upoch": 18,
+      "oddsengine": 17,
+      "idlex": 9
     },
     "allTime": {
-      "memoria": 55,
-      "stoa": 23,
-      "hey": 23,
-      "rushr": 222,
-      "zolva": 24,
+      "memoria": 59,
+      "stoa": 25,
+      "hey": 25,
+      "rushr": 255,
+      "zolva": 26,
       "oak": 10,
-      "upoch": 50,
-      "oddsengine": 51,
-      "idlex": 12
+      "upoch": 59,
+      "oddsengine": 59,
+      "idlex": 18
     }
   },
   "budget": {
     "monthlyUsd": "25.00",
-    "usedPct": 3
+    "usedPct": 5
   },
   "payments": [
     {
