@@ -1,64 +1,64 @@
 {
-  "updated": "2026-12-03T12:53:06.298Z",
+  "updated": "2026-12-03T17:21:25.523Z",
   "month": "2026-12",
   "thisMonth": {
-    "runs": 5,
-    "aiUsd": "1.46",
-    "oddsEngineChecks": 20,
-    "oddsEngineUsd": "0.40",
-    "upochTransactions": 9,
+    "runs": 6,
+    "aiUsd": "1.79",
+    "oddsEngineChecks": 24,
+    "oddsEngineUsd": "0.48",
+    "upochTransactions": 10,
     "networkFeesEth": "0",
     "networkFeesUsd": "0.00",
     "payments": 0,
     "paymentsUsd": "0.00",
-    "computeJobs": 5,
-    "computeUsd": "0.0063",
-    "totalUsd": "1.87",
+    "computeJobs": 6,
+    "computeUsd": "0.0075",
+    "totalUsd": "2.28",
     "trades": 2,
     "tradedUsd": "0.20"
   },
   "allTime": {
-    "runs": 31,
-    "aiUsd": "7.39",
-    "oddsEngineChecks": 104,
-    "oddsEngineUsd": "2.08",
-    "upochTransactions": 45,
+    "runs": 32,
+    "aiUsd": "7.72",
+    "oddsEngineChecks": 108,
+    "oddsEngineUsd": "2.16",
+    "upochTransactions": 46,
     "networkFeesEth": "0.000018499789426",
     "networkFeesUsd": "0.03",
     "payments": 2,
     "paymentsUsd": "0.00",
-    "computeJobs": 13,
-    "computeUsd": "0.0161",
-    "totalUsd": "9.51",
+    "computeJobs": 14,
+    "computeUsd": "0.0173",
+    "totalUsd": "9.93",
     "trades": 7,
     "tradedUsd": "0.82"
   },
   "partners": {
     "thisMonth": {
-      "memoria": 12,
-      "stoa": 5,
-      "hey": 5,
-      "rushr": 71,
-      "zolva": 6,
-      "upoch": 18,
-      "oddsengine": 17,
-      "idlex": 9
+      "memoria": 14,
+      "stoa": 6,
+      "hey": 6,
+      "rushr": 78,
+      "zolva": 7,
+      "upoch": 20,
+      "oddsengine": 20,
+      "idlex": 10
     },
     "allTime": {
-      "memoria": 59,
-      "stoa": 25,
-      "hey": 25,
-      "rushr": 255,
-      "zolva": 26,
+      "memoria": 61,
+      "stoa": 26,
+      "hey": 26,
+      "rushr": 262,
+      "zolva": 27,
       "oak": 10,
-      "upoch": 59,
-      "oddsengine": 59,
-      "idlex": 18
+      "upoch": 61,
+      "oddsengine": 62,
+      "idlex": 19
     }
   },
   "budget": {
     "monthlyUsd": "25.00",
-    "usedPct": 5
+    "usedPct": 7
   },
   "payments": [
     {
