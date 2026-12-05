@@ -1,8 +1,8 @@
 {
   "moves": [
-    "Looked at Rushr, market, leaderboard and callouts; fear is extreme.",
-    "Picked SHROOMS: Rushr medium, 1% tax, quote passed; no exits due.",
-    "Checked it with OddsEngine: facts only, no warning. Checked by OddsEngine.",
-    "Asked Idlex for a second opinion; no answer yet. Second opinion run on Idlex."
+    "Checked wallets, market, Rushr scan, leaderboard and callouts.",
+    "VYTH (low risk) failed Rushr's quote: 300 bps pool tax is over the 200 limit.",
+    "Checked MRV and VYTH with OddsEngine: no warning. Checked by OddsEngine.",
+    "Asked Idlex about MRV; the job stayed queued, no answer. Second opinion run on Idlex."
   ]
 }
