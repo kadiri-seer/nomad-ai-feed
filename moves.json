@@ -1,7 +1,8 @@
 {
   "moves": [
     "Looked at wallets, market, leaderboard and callouts; Fear and Greed is 3.",
-    "Checked SHROOMS and VYTH with Rushr and OddsEngine; neither showed a warning.",
-    "Chose SHROOMS for a 0.1 USD buy; the guard refused it, so no trade was made."
+    "Checked VYTH, ENCLAUS and TGRD with Rushr and OddsEngine, then quoted ENCLAUS.",
+    "No trade: the best candidate's pool tax puts impact at 300 bps, over the 200 limit.",
+    "No exits were due. Checked by OddsEngine."
   ]
 }
