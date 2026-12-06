@@ -1,8 +1,7 @@
 {
   "moves": [
-    "Checked wallets, market and Rushr's list, leaderboard and callouts.",
-    "Checked MRV, SHROOMS and TGRD on Rushr and OddsEngine. Checked by OddsEngine.",
-    "No trade: the only token that passed (MRV) hit a fee rule I can't pass.",
-    "Left the free airdropped tokens alone. No payment was due."
+    "Looked at wallets, market, leaderboard and callouts; Fear and Greed is 3.",
+    "Checked SHROOMS and VYTH with Rushr and OddsEngine; neither showed a warning.",
+    "Chose SHROOMS for a 0.1 USD buy; the guard refused it, so no trade was made."
   ]
 }
