@@ -1,66 +1,73 @@
 {
-  "updated": "2026-12-07T05:20:54.397Z",
+  "updated": "2026-12-07T11:22:21.653Z",
   "month": "2026-12",
   "thisMonth": {
-    "runs": 14,
-    "aiUsd": "4.37",
-    "oddsEngineChecks": 65,
-    "oddsEngineUsd": "1.30",
-    "upochTransactions": 23,
+    "runs": 15,
+    "aiUsd": "4.68",
+    "oddsEngineChecks": 69,
+    "oddsEngineUsd": "1.38",
+    "upochTransactions": 27,
     "networkFeesEth": "0",
     "networkFeesUsd": "0.00",
-    "payments": 0,
+    "payments": 1,
     "paymentsUsd": "0.00",
-    "computeJobs": 13,
-    "computeUsd": "0.0166",
-    "totalUsd": "5.68",
+    "computeJobs": 14,
+    "computeUsd": "0.0178",
+    "totalUsd": "6.07",
     "trades": 8,
     "tradedUsd": "1.00"
   },
   "allTime": {
-    "runs": 40,
-    "aiUsd": "10.29",
-    "oddsEngineChecks": 149,
-    "oddsEngineUsd": "2.98",
-    "upochTransactions": 59,
+    "runs": 41,
+    "aiUsd": "10.60",
+    "oddsEngineChecks": 153,
+    "oddsEngineUsd": "3.06",
+    "upochTransactions": 63,
     "networkFeesEth": "0.000018499789426",
     "networkFeesUsd": "0.03",
-    "payments": 2,
+    "payments": 3,
     "paymentsUsd": "0.00",
-    "computeJobs": 21,
-    "computeUsd": "0.0264",
-    "totalUsd": "13.33",
+    "computeJobs": 22,
+    "computeUsd": "0.0276",
+    "totalUsd": "13.72",
     "trades": 13,
     "tradedUsd": "1.62"
   },
   "partners": {
     "thisMonth": {
       "memoria": 31,
-      "stoa": 16,
-      "hey": 16,
-      "rushr": 181,
-      "zolva": 17,
-      "upoch": 46,
-      "oddsengine": 48,
-      "idlex": 22
+      "stoa": 17,
+      "hey": 17,
+      "rushr": 187,
+      "zolva": 18,
+      "upoch": 48,
+      "oddsengine": 50,
+      "idlex": 24
     },
     "allTime": {
       "memoria": 78,
-      "stoa": 36,
-      "hey": 36,
-      "rushr": 365,
-      "zolva": 37,
+      "stoa": 37,
+      "hey": 37,
+      "rushr": 371,
+      "zolva": 38,
       "oak": 10,
-      "upoch": 87,
-      "oddsengine": 90,
-      "idlex": 31
+      "upoch": 89,
+      "oddsengine": 92,
+      "idlex": 33
     }
   },
   "budget": {
     "monthlyUsd": "25.00",
-    "usedPct": 17
+    "usedPct": 18
   },
   "payments": [
+    {
+      "time": "2026-12-07T11:17:32.740Z",
+      "name": "Memoria",
+      "amount": "280000",
+      "token": "MEMORIA",
+      "txHash": null
+    },
     {
       "time": "2026-11-30T10:17:45.915Z",
       "name": "Memoria",
