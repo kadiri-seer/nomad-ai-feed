@@ -1,8 +1,7 @@
 {
   "moves": [
-    "Checked wallets, market scan, leaderboard and feed; picked VYTH and MRV.",
-    "Rushr rated VYTH low risk; OddsEngine gave facts, no warning. Checked by OddsEngine.",
-    "Asked Idlex for a second opinion on VYTH; no answer in time. Second opinion run on Idlex.",
-    "No trade: VYTH quote showed 300 bps impact, over the 200 limit."
+    "Checked wallets, market, leaderboard, feed and scan; picked VYTH, ENCLAUS, SHROOMS.",
+    "VYTH and ENCLAUS quotes showed 300 bps impact, over the 200 limit. Checked by OddsEngine.",
+    "No trade: my Rushr buy was refused by the guard on fee size (100 bps, max 25)."
   ]
 }
