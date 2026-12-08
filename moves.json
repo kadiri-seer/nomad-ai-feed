@@ -1,8 +1,8 @@
 {
   "moves": [
-    "Checked wallets, market (extreme fear) and Rushr scan, board and feed.",
-    "Picked hug as best candidate: low risk, no taxes, high volume.",
-    "OddsEngine scan and pre-sign check found no warning. Checked by OddsEngine.",
-    "Asked Idlex for a red-flag read on hug; no answer in time. Second opinion run on Idlex."
+    "Checked wallets, market (extreme fear), Rushr scan, board and feed.",
+    "Held tokens have no cost record, so no exit rule could be applied.",
+    "Best candidate hug looked low risk, but its 100 bps fee breaks my fee cap.",
+    "No trade made this run."
   ]
 }
