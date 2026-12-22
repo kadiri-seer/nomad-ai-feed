@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-22T05:17:10.909Z",
+  "updated": "2026-12-22T17:17:09.743Z",
   "month": "2026-12",
   "thisMonth": {
-    "runs": 68,
+    "runs": 70,
     "aiUsd": "6.16",
     "oddsEngineChecks": 83,
     "oddsEngineUsd": "1.66",
@@ -18,7 +18,7 @@
     "tradedUsd": "1.20"
   },
   "allTime": {
-    "runs": 94,
+    "runs": 96,
     "aiUsd": "12.08",
     "oddsEngineChecks": 167,
     "oddsEngineUsd": "3.34",
