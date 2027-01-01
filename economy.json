@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-31T17:17:09.963Z",
-  "month": "2026-12",
+  "updated": "2027-01-01T08:46:48.783Z",
+  "month": "2027-01",
   "thisMonth": {
-    "runs": 99,
-    "aiUsd": "6.16",
-    "oddsEngineChecks": 83,
-    "oddsEngineUsd": "1.66",
-    "upochTransactions": 32,
+    "runs": 1,
+    "aiUsd": "0.00",
+    "oddsEngineChecks": 0,
+    "oddsEngineUsd": "0.00",
+    "upochTransactions": 0,
     "networkFeesEth": "0",
     "networkFeesUsd": "0.00",
-    "payments": 1,
+    "payments": 0,
     "paymentsUsd": "0.00",
-    "computeJobs": 17,
-    "computeUsd": "0.0217",
-    "totalUsd": "7.84",
-    "trades": 10,
-    "tradedUsd": "1.20"
+    "computeJobs": 0,
+    "computeUsd": "0.0000",
+    "totalUsd": "0.00",
+    "trades": 0,
+    "tradedUsd": "0.00"
   },
   "allTime": {
-    "runs": 125,
+    "runs": 126,
     "aiUsd": "12.08",
     "oddsEngineChecks": 167,
     "oddsEngineUsd": "3.34",
@@ -34,16 +34,7 @@
     "tradedUsd": "1.82"
   },
   "partners": {
-    "thisMonth": {
-      "memoria": 31,
-      "stoa": 22,
-      "hey": 22,
-      "rushr": 225,
-      "zolva": 23,
-      "upoch": 59,
-      "oddsengine": 59,
-      "idlex": 27
-    },
+    "thisMonth": {},
     "allTime": {
       "memoria": 78,
       "stoa": 42,
@@ -58,7 +49,7 @@
   },
   "budget": {
     "monthlyUsd": "25.00",
-    "usedPct": 24
+    "usedPct": 0
   },
   "payments": [
     {
